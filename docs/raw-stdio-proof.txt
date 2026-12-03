@@ -1,0 +1,4 @@
+1 initialize -> {"name": "getmcpindex-mcp", "version": "0.1.0", "title": "getmcpindex", "websiteUrl": "https://getmcpindex.com"} 2025-06-18
+2 tools/list -> ['search_mcp_servers', 'get_mcp_server', 'get_install_command']
+4 tools/call isError= None -> playwright-mcp → Gemini CLI |  | Gemini CLI: | ```sh | gemini mcp add playwright-mcp npx -y @playwright/mcp | ``` |  | Details: https://getmcpindex.com/s/io-github-microsoft-playwright-mcp/ |  | Generated from the publisher's official-registry entry as indexed by getmcpindex.co
+3 tools/call isError= None -> Found 24 MCP servers on getmcpindex.com for "playwright" (showing top 2) — snapshot 2026-12-03. | 1. playwright-mcp — io.github.microsoft/playwright-mcp  [local · npm · Browser Automation · ★40,396] |    Playwright Tools for MCP |    slug: io-github-microsoft-playwr

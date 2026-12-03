@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tekvisions/getmcpindex-mcp",
+  "title": "getmcpindex",
+  "description": "Read-only search and install commands for 35,000+ active MCP servers, from getmcpindex.com.",
+  "version": "0.1.0",
+  "websiteUrl": "https://getmcpindex.com",
+  "repository": {
+    "url": "https://github.com/tekvisions/getmcpindex-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "getmcpindex-mcp",
+      "version": "0.1.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

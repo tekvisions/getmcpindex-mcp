@@ -1,0 +1,33 @@
+
+> getmcpindex-mcp@0.1.0 prepublishOnly
+> npm run typecheck && npm test && npm run build
+
+
+> getmcpindex-mcp@0.1.0 typecheck
+> tsc --noEmit
+
+
+> getmcpindex-mcp@0.1.0 test
+> vitest run --exclude tests/e2e.test.ts --exclude tests/live.test.ts
+
+
+ RUN  v3.2.7 /workspace/getmcpindex-mcp
+
+ ✓ tests/safety.test.ts (4 tests) 9ms
+ ✓ tests/install.test.ts (17 tests) 12ms
+ ✓ tests/catalog.test.ts (24 tests) 42ms
+ ✓ tests/http.test.ts (17 tests) 61ms
+ ✓ tests/server-json.test.ts (5 tests) 80ms
+ ✓ tests/server.test.ts (7 tests) 78ms
+ ✓ tests/page.test.ts (7 tests) 4ms
+ ✓ tests/http-server.test.ts (5 tests) 112ms
+
+ Test Files  8 passed (8)
+      Tests  86 passed (86)
+   Start at  12:14:54
+   Duration  584ms (transform 364ms, setup 0ms, collect 1.05s, tests 397ms, environment 1ms, prepare 576ms)
+
+
+> getmcpindex-mcp@0.1.0 build
+> tsc -p tsconfig.build.json && node scripts/postbuild.mjs
+

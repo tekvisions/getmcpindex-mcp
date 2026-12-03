@@ -1,0 +1,40 @@
+
+Caused by: Error: Failed to load url ../src/server.js (resolved id: ../src/server.js) in /workspace/getmcpindex-mcp/tests/server.test.ts. Does the file exist?
+ ❯ loadAndTransform node_modules/vite/dist/node/chunks/config.js:22907:33
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/9]⎯
+
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/safety.test.ts > static read-only guarantees > has source files
+AssertionError: expected 0 to be greater than 5
+ ❯ tests/safety.test.ts:11:53
+      9| 
+     10| describe("static read-only guarantees", () => {
+     11|   it("has source files", () => expect(files.length).toBeGreaterThan(5)…
+       |                                                     ^
+     12| 
+     13|   it("never writes to the filesystem or spawns processes", () => {
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[8/9]⎯
+
+ FAIL  tests/safety.test.ts > static read-only guarantees > only http.ts calls fetch and only against the fixed origin
+Error: ENOENT: no such file or directory, open '/workspace/getmcpindex-mcp/src/constants.ts'
+ ❯ read tests/safety.test.ts:8:29
+      6| const srcDir = fileURLToPath(new URL("../src", import.meta.url));
+      7| const files = readdirSync(srcDir).filter((f) => f.endsWith(".ts"));
+      8| const read = (f: string) => readFileSync(join(srcDir, f), "utf8");
+       |                             ^
+      9| 
+     10| describe("static read-only guarantees", () => {
+ ❯ tests/safety.test.ts:25:12
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[9/9]⎯
+
+
+ Test Files  8 failed (8)
+      Tests  2 failed | 2 passed (4)
+   Start at  12:06:47
+   Duration  437ms (transform 211ms, setup 0ms, collect 13ms, tests 5ms, environment 1ms, prepare 461ms)
+

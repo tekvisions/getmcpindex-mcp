@@ -1,0 +1,7 @@
+ ✓ tests/e2e.test.ts (2 tests) 383ms
+ ✓ tests/live.test.ts (4 tests) 2238ms
+   ✓ LIVE smoke: dist/cli.js against https://getmcpindex.com > search_mcp_servers 'playwright' finds Microsoft's Playwright MCP  715ms
+   ✓ LIVE smoke: dist/cli.js against https://getmcpindex.com > get_install_command works for every client on a local and a remote server  886ms
+   ✓ LIVE smoke: dist/cli.js against https://getmcpindex.com > unknown slug is a clean tool error  356ms
+ Test Files  2 passed (2)
+      Tests  6 passed (6)

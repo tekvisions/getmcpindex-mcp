@@ -1,0 +1,160 @@
+getmcpindex-mcp 0.1.0 ready on stdio
+
+=== initialize
+{
+  "server": {
+    "name": "getmcpindex-mcp",
+    "title": "getmcpindex",
+    "version": "0.1.0",
+    "websiteUrl": "https://getmcpindex.com"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": true
+    }
+  }
+}
+
+=== tools/list
+[
+  {
+    "name": "search_mcp_servers",
+    "required": [
+      "query"
+    ],
+    "readOnly": true
+  },
+  {
+    "name": "get_mcp_server",
+    "required": [
+      "slug"
+    ],
+    "readOnly": true
+  },
+  {
+    "name": "get_install_command",
+    "required": [
+      "slug",
+      "client"
+    ],
+    "readOnly": true
+  }
+]
+
+=== tools/call search_mcp_servers {query:"playwright"}  (640 ms, source=catalog)
+Found 24 MCP servers on getmcpindex.com for "playwright" (showing top 5) — snapshot 2026-12-03.
+1. playwright-mcp — io.github.microsoft/playwright-mcp  [local · npm · Browser Automation · ★40,396]
+   Playwright Tools for MCP
+   slug: io-github-microsoft-playwright-mcp  ·  https://getmcpindex.com/s/io-github-microsoft-playwright-mcp/
+2. invisible_playwright_mcp — io.github.oss-invisible/invisible-playwright-mcp  [local · pypi · Browser Automation · ★690]
+   AI browser agent: browses, clicks, types, and reads real web pages from plain-English instructions.
+   slug: io-github-oss-invisible-invisible-playwright-mcp  ·  https://getmcpindex.com/s/io-github-oss-invisible-invisible-playwright-mcp/
+3. k11 Playwright QA — io.github.K11-Software-Solutions/playwright-qa  [local · npm · Browser Automation · ★0]
+   User stories to verified Playwright tests, and self-healing locators with an audit trail.
+   slug: io-github-k11-software-solutions-playwright-qa  ·  https://getmcpindex.com/s/io-github-k11-software-solutions-playwright-qa/
+4. Playwright E2E MCP — io.github.xsignon-secure/E2E  [local · npm · Browser Automation · ★6]
+   Diagnose and fix Playwright tests (TS, pytest): CI reports, traces, verified fixes, flaky verdicts.
+   slug: io-github-xsignon-secure-e2e  ·  https://getmcpindex.com/s/io-github-xsignon-secure-e2e/
+5. playwright-mcp-server — com.thenextgennexus/playwright-mcp-server  [remote · hosted · Browser Automation]
+   Playwright browser automation — navigate, click, fill forms, extract, screenshot — 17 agent tools.
+   slug: com-thenextgennexus-playwright-mcp-server  ·  https://getmcpindex.com/s/com-thenextgennexus-playwright-mcp-server/
+Next: get_install_command { slug, client } for a ready-to-paste command, or get_mcp_server { slug } for details.
+
+=== tools/call get_mcp_server  (68 ms)
+playwright-mcp (io.github.microsoft/playwright-mcp)
+Playwright Tools for MCP
+URL: https://getmcpindex.com/s/io-github-microsoft-playwright-mcp/
+Transport: local
+Category: Browser Automation
+Version: 0.0.86
+Distribution: npm
+Repository: https://github.com/microsoft/playwright-mcp
+License: Apache-2.0
+GitHub stars: 40,396
+npm downloads / week: 9,303,866
+Registry updated: 2026-11-18T18:58:24.162423Z
+Auth: No credentials declared in the registry entry (a publisher declaration, not independently verified).
+Install snippets for: claude-code, cursor, codex, chatgpt, claude-desktop, gemini
+Call get_install_command with slug "io-github-microsoft-playwright-mcp" and one of: claude-code, cursor, codex, chatgpt, claude-desktop, gemini.
+Facts are publisher declarations from the official MCP registry; not a safety review or a tested availability check.
+
+=== tools/call get_install_command {client:"claude-code"}  (56 ms)
+playwright-mcp → Claude Code
+
+Claude Code:
+```sh
+claude mcp add --transport stdio playwright-mcp -- npx -y @playwright/mcp
+```
+
+Details: https://getmcpindex.com/s/io-github-microsoft-playwright-mcp/
+
+Generated from the publisher's official-registry entry as indexed by getmcpindex.com. It has not been run or tested; review the package, permissions and any required secrets before use.
+
+=== tools/call get_install_command {client:"cursor"}  (29 ms)
+playwright-mcp → Cursor
+
+Claude Desktop / Cursor (mcpServers JSON) — .cursor/mcp.json (project) or ~/.cursor/mcp.json (global):
+```json
+{
+  "mcpServers": {
+    "playwright-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp"
+      ]
+    }
+  }
+}
+```
+
+Details: https://getmcpindex.com/s/io-github-microsoft-playwright-mcp/
+
+Generated from the publisher's official-registry entry as indexed by getmcpindex.com. It has not been run or tested; review the package, permissions and any required secrets before use.
+
+=== tools/call get_install_command {client:"codex"}  (31 ms)
+playwright-mcp → Codex
+
+Codex CLI:
+```sh
+codex mcp add playwright-mcp -- npx -y @playwright/mcp
+```
+
+Codex (~/.codex/config.toml):
+```toml
+[mcp_servers.playwright-mcp]
+command = "npx"
+args = ["-y", "@playwright/mcp"]
+```
+
+Details: https://getmcpindex.com/s/io-github-microsoft-playwright-mcp/
+
+Generated from the publisher's official-registry entry as indexed by getmcpindex.com. It has not been run or tested; review the package, permissions and any required secrets before use.
+
+=== tools/call get_install_command {context7, claude-desktop}
+Context7 → Claude Desktop
+
+Claude Desktop (mcpServers JSON) — claude_desktop_config.json (Claude Desktop → Settings → Developer → Edit Config):
+```json
+{
+  "mcpServers": {
+    "context7": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://mcp.context7.com/mcp"
+      ]
+    }
+  }
+}
+```
+
+Note: Claude Desktop reaches remote servers through the mcp-remote bridge (or add it as a Connector in Settings).
+
+Details: https://getmcpindex.com/s/io-github-upstash-context7/
+
+Generated from the publisher's official-registry entry as indexed by getmcpindex.com. It has not been run or tested; review the package, permissions and any required secrets before use.
+
+=== tools/call get_mcp_server {unknown slug}  isError=true
+No server with slug "definitely-not-a-real-server-xyz" is listed on getmcpindex.com. Use search_mcp_servers to find the right slug.
