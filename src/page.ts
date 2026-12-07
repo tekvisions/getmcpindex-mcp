@@ -116,7 +116,7 @@ export function parseServerPage(html: string): ParsedPage {
   const stat = (re: RegExp): string | undefined => re.exec(html)?.[1];
   page.stars = num(stat(/<span class="stat"><b>([\d,]+)<\/b> GitHub stars?<\/span>/i));
   page.forks = num(stat(/<span class="stat"><b>([\d,]+)<\/b> forks?<\/span>/i));
-  page.npmWeekly = num(stat(/<span class="stat"><b>([\d,]+)<\/b> npm downloads \/ week<\/span>/i));
+  page.npmWeekly = num(stat(/<span class="stat"><b>([\d,]+)<\/b> npm downloads \/ week/i));
   page.license = stat(/<span class="stat">License <b>([^<]+)<\/b><\/span>/i);
   page.lastCommit = stat(/<span class="stat">Last commit <b>([^<]+)<\/b><\/span>/i);
 

@@ -63,4 +63,8 @@ describe("parseServerPage (live getmcpindex.com server page)", () => {
     expect(p.snippets).toEqual([]);
     expect(p.registryName).toBeUndefined();
   });
+  it("reads weekly npm downloads when the redesigned page appends a rank suffix", () => {
+    const html = '<div class="d-stats"><span class="stat"><b>8,195,019</b> npm downloads / week · #1 of 2907 with a weekly npm count</span></div>';
+    expect(parseServerPage(html).npmWeekly).toBe(8195019);
+  });
 });
