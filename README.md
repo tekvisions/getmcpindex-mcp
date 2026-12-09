@@ -2,7 +2,6 @@
 
 [![npm](https://img.shields.io/npm/v/getmcpindex-mcp)](https://www.npmjs.com/package/getmcpindex-mcp)
 [![license](https://img.shields.io/npm/l/getmcpindex-mcp)](LICENSE)
-<!-- Glama badge: replace OWNER/REPO after the server is listed at https://glama.ai/mcp/servers -->
 [![tekvisions/getmcpindex-mcp MCP server](https://glama.ai/mcp/servers/tekvisions/getmcpindex-mcp/badges/score.svg)](https://glama.ai/mcp/servers/tekvisions/getmcpindex-mcp)
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/tekvisions/getmcpindex-mcp)
 
@@ -92,6 +91,11 @@ Stateless (no sessions), JSON responses, `GET /healthz`, 1 MB request cap, CORS 
 - **No filesystem writes, no child processes, no secrets.** Slugs are validated before use, and install snippets are only
   generated from allow-listed package identifiers.
 - Facts are publisher declarations from the official registry, not a safety review.
+
+## Glama listing
+
+Browse the server's tools, check its quality score and try it online with [MCP Inspector](https://glama.ai/mcp/inspector) on its
+[Glama page](https://glama.ai/mcp/servers/tekvisions/getmcpindex-mcp).
 
 ## Develop
 
