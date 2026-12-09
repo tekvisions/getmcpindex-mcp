@@ -4,11 +4,14 @@
 [![license](https://img.shields.io/npm/l/getmcpindex-mcp)](LICENSE)
 <!-- Glama badge: replace OWNER/REPO after the server is listed at https://glama.ai/mcp/servers -->
 [![tekvisions/getmcpindex-mcp MCP server](https://glama.ai/mcp/servers/tekvisions/getmcpindex-mcp/badges/score.svg)](https://glama.ai/mcp/servers/tekvisions/getmcpindex-mcp)
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/tekvisions/getmcpindex-mcp)
 
 **Ask your AI assistant to find and install MCP servers.** `getmcpindex-mcp` is a small, strictly read-only
 [Model Context Protocol](https://modelcontextprotocol.io) server that searches the live catalog at
 [**getmcpindex.com**](https://getmcpindex.com) — 35,000+ servers from the official MCP registry that were
 updated in the last 30 days — and returns ready-to-paste install commands for your AI app.
+
+More on the site: [best MCP servers](https://getmcpindex.com/best-mcp-servers/) · [MCP config JSON guide](https://getmcpindex.com/guides/mcp-config-json/)
 
 > "Find me a Postgres MCP server and give me the Cursor config."  →  `search_mcp_servers` → `get_install_command`
 
