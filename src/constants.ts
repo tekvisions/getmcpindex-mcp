@@ -1,7 +1,7 @@
 /** The only origin this package will ever contact. Not configurable on purpose. */
 export const BASE_URL = "https://getmcpindex.com";
 
-export const VERSION = "0.1.0";
+export const VERSION = "0.1.1";
 export const SERVER_NAME = "getmcpindex-mcp";
 export const USER_AGENT = `getmcpindex-mcp/${VERSION} (+https://getmcpindex.com)`;
 
