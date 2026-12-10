@@ -4,6 +4,7 @@
 [![license](https://img.shields.io/npm/l/getmcpindex-mcp)](LICENSE)
 [![tekvisions/getmcpindex-mcp MCP server](https://glama.ai/mcp/servers/tekvisions/getmcpindex-mcp/badges/score.svg)](https://glama.ai/mcp/servers/tekvisions/getmcpindex-mcp)
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/tekvisions/getmcpindex-mcp)
+[![M8ven Score](https://m8ven.ai/badge/mcp/tekvisions-getmcpindex-mcp-wed889?v=4d9843e77144ba03c9f73a768e632eeb)](https://m8ven.ai/mcp/tekvisions-getmcpindex-mcp-wed889?s=readme)
 
 **Ask your AI assistant to find and install MCP servers.** `getmcpindex-mcp` is a small, strictly read-only
 [Model Context Protocol](https://modelcontextprotocol.io) server that searches the live catalog at
